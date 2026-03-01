@@ -1,0 +1,5 @@
+.profile-bg {
+    background-image: url('../images/bg_texture.png');
+    background-size: cover;
+    background-position: center;
+}

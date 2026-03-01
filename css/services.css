@@ -1,0 +1,73 @@
+/* Cards (Services) */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: var(--base-bg);
+    border-radius: 4px;
+    padding: 40px 30px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: var(--accent-color);
+}
+
+.card p {
+    color: var(--text-light);
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+
+/* Flow Styles */
+.flow-list {
+    list-style: none;
+    text-align: left;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.flow-item {
+    margin-bottom: 30px;
+    position: relative;
+    padding-left: 60px;
+}
+
+.flow-number {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--sub-color);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-family: var(--font-serif);
+}
+
+.flow-title {
+    display: block;
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: var(--accent-color);
+    font-family: var(--font-serif);
+}
